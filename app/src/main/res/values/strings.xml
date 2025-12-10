@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">GameStore</string>
+
+    <!-- Login & Register -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_to_continue">Login to continue</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="create_account">Create Account</string>
+
+    <!-- Profil -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="role">Role</string>
+    <string name="games_added">Games Added</string>
+    <string name="feature_coming_soon">Feature coming soon!</string>
+
+    <!-- Dashboard -->
+    <string name="game_store">Game Store</string>
+    <string name="search_games">Search games…</string>
+    <string name="filter_by">Filter by:</string>
+    <string name="clear">Clear</string>
+    <string name="all_genres">All Genres</string>
+    <string name="add_game">Add Game</string>
+    <string name="dashboard_profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="no_games">No games available\nClick + to add your first game!</string>
+    <string name="no_games_found">No games found\nTry different search or filter</string>
+    <string name="filters_cleared">Filters cleared</string>
+
+    <!-- Game Form -->
+    <string name="add_new_game">Add New Game</string>
+    <string name="edit_game">Edit Game</string>
+    <string name="game_title">Game Title</string>
+    <string name="description">Description</string>
+    <string name="genre">Genre</string>
+    <string name="price">Price</string>
+    <string name="select_thumbnail">Select Thumbnail</string>
+    <string name="select_additional_images">Select Additional Images</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Game Detail -->
+    <string name="game_details">Game Details</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="additional_images">Additional Images</string>
+
+    <!-- Messages -->
+    <string name="login_success">Login successful!</string>
+    <string name="registration_success">Registration successful!</string>
+    <string name="game_added_success">Game added successfully!</string>
+    <string name="game_updated_success">Game updated successfully!</string>
+    <string name="game_deleted_success">Game deleted successfully!</string>
+    <string name="error_required_fields">Please fill all required fields</string>
+    <string name="error_username_exists">Username already exists</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+
+    <!-- Genres -->
+    <string name="action">Action</string>
+    <string name="adventure">Adventure</string>
+    <string name="puzzle">Puzzle</string>
+    <string name="horror">Horror</string>
+    <string name="casual">Casual</string>
+    <string name="fighting">Fighting</string>
+    <string name="strategy">Strategy</string>
+    <string name="rpg">RPG</string>
+    <string name="sports">Sports</string>
+
+    <!-- Edit Profile -->
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="email_address">Email Address</string>
+    <string name="change_password_optional">Change Password (Optional)</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="password_changed_logout">Please login again with new password</string>
+    <string name="password_min_length">Password must be at least 6 characters</string>
+    <string name="password_not_match">New passwords do not match</string>
+    <string name="current_password_required">Current password is required</string>
+    <string name="new_password_required">New password cannot be empty</string>
+    <string name="confirm_password_required">Please confirm new password</string>
+    <string name="current_password_incorrect">Current password is incorrect</string>
+    <string name="profile_updated_success">Profile updated successfully</string>
+    <string name="profile_update_failed">Failed to update profile</string>
+    <string name="email_cannot_empty">Email cannot be empty</string>
+
+    <!-- Add/Edit Game -->
+    <string name="thumbnail_image">Thumbnail Image</string>
+    <string name="additional_images_optional">Additional Images (Optional)</string>
+    <string name="thumbnail_selected">Thumbnail selected</string>
+    <string name="additional_image_added">Additional image added (%d)</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="enter_valid_price">Please enter valid price</string>
+    <string name="failed_update_game">Failed to update game</string>
+    <string name="failed_add_game">Failed to add game</string>
+    <string name="user_not_found">User not found</string>
+
+    <!-- Other -->
+    <string name="user">User</string>
+    <string name="admin">Admin</string>
+
+    <!-- Array untuk Spinner -->
+    <string-array name="genres">
+        <item>Action</item>
+        <item>Adventure</item>
+        <item>Puzzle</item>
+        <item>Horror</item>
+        <item>Casual</item>
+        <item>Fighting</item>
+        <item>Strategy</item>
+        <item>RPG</item>
+        <item>Sports</item>
+    </string-array>
+</resources>
